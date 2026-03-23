@@ -1,21 +1,26 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Inter } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
+const inter = Inter({
   variable: "--font-geist-sans",
   subsets: ["latin"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
 export const metadata: Metadata = {
-  title: "CloudPhoneHub",
+  title: "CloudPhonePro — Compare & Find the Best Cloud Phone",
   description:
-    "Cloud phone management platform for multi-device control, automation, and scalable operations",
+    "Stop guessing. Compare cloud phone providers, read expert reviews, and find the best cloud phone for gaming, automation, multi-account management, and more.",
+  keywords: [
+    "cloud phone",
+    "virtual android",
+    "cloud phone comparison",
+    "best cloud phone",
+    "LDCloud",
+    "Redfinger",
+    "VMOS Cloud",
+    "UgPhone",
+  ],
 };
 
 export default function RootLayout({
@@ -25,9 +30,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+      <body className={`${inter.variable} antialiased`}>
         {children}
       </body>
     </html>
